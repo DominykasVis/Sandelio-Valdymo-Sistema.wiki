@@ -1,0 +1,2 @@
+Šiame GitHub yra įkelti projekto php scriptai, leidžiantys susisiekti su duomenų baze naudojant REST API.
+scriptais sukuriamos http GET užklausos, kuriomis išvedamos visos prekės arba atskirai po vieną, naudojant pirminį raktą ID.
